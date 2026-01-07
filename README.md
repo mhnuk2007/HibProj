@@ -120,4 +120,4 @@ This project is licensed under the MIT License.
 
 ## 📫 Contact
 
-Developed by **Mohan Lal
+Developed by **Mohan Lal**
