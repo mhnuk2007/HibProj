@@ -90,7 +90,7 @@ StudentManagementSystem/
    <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
    <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/studentdb</property>
    <property name="hibernate.connection.username">postgres</property>
-   <property name="hibernate.connection.password">0000</property>
+   <property name="hibernate.connection.password">YOUR_DATABASE_PASSWORD</property>
    ```
 
 4. Compile and run `Main.java` in your IDE.
@@ -121,3 +121,7 @@ This project is licensed under the MIT License.
 ## 📫 Contact
 
 Developed by **Mohan Lal**
+
+---
+
+**Mohan Lal** · [Portfolio](https://mhnuk2007.tech/) · [LinkedIn](https://www.linkedin.com/in/mhnuk2007/) · [GitHub Profile](https://github.com/mhnuk2007)
